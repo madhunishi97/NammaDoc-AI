@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NammaDoc AI | Global Document Explainer</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fc;
+            color: #1e293b;
+            margin: 0;
+        }
+
+        header {
+            background: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        header h2 {
+            color: #2563eb;
+            margin: 0;
+        }
+
+        header span {
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 55px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .tag {
+            color: #2563eb;
+            font-weight: bold;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 38px;
+        }
+
+        .subtitle {
+            color: #64748b;
+            line-height: 1.7;
+            margin-bottom: 35px;
+        }
+
+        .upload-box,
+        .language-box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 22px;
+        }
+
+        .upload-box {
+            border: 2px dashed #93b4f5;
+        }
+
+        .upload-icon {
+            font-size: 42px;
+        }
+
+        input[type="file"] {
+            margin-top: 15px;
+            max-width: 100%;
+        }
+
+        .language-box {
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        select {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            background: white;
+            font-size: 15px;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        footer {
+            color: #64748b;
+            font-size: 13px;
+            margin-top: 40px;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+
+            h1 {
+                font-size: 29px;
+            }
+
+            .container {
+                margin: 25px auto;
+            }
+
+            .upload-box,
+            .language-box {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>NammaDoc AI</h2>
+    <span>Understand documents. Know your next step.</span>
+</header>
+
+<main class="container">
+
+    <div class="tag">AI FOR GLOBAL COMMUNITIES</div>
+
+    <h1>Understand Any Document Easily</h1>
+
+    <p class="subtitle">
+        Upload your official document and understand
+        important information in your preferred language.
+        <br>
+        Any Document. Any Language. Anywhere.
+    </p>
+
+    <form action="/upload" method="POST" enctype="multipart/form-data">
+
+        <section class="upload-box">
+
+            <div class="upload-icon">📄</div>
+
+            <h3>Upload Your Document</h3>
+
+            <p>
+                Upload a PDF (minimum 2 pages) or a document photo
+                (JPG, JPEG, PNG, WEBP).
+            </p>
+
+            <input
+                type="file"
+                name="document"
+                accept=".pdf,.jpg,.jpeg,.png,.webp,application/pdf,image/jpeg,image/png,image/webp"
+                required
+            >
+
+        </section>
+
+        <section class="language-box">
+
+            <label for="language">
+                Choose Your Preferred Language
+            </label>
+
+            <select id="language" name="language" required>
+
+                <optgroup label="Popular Global Languages">
+                    <option value="English">English</option>
+                    <option value="Tamil">தமிழ் (Tamil)</option>
+                    <option value="Hindi">हिन्दी (Hindi)</option>
+                    <option value="Spanish">Español (Spanish)</option>
+                    <option value="French">Français (French)</option>
+                    <option value="German">Deutsch (German)</option>
+                    <option value="Portuguese">Português (Portuguese)</option>
+                    <option value="Arabic">العربية (Arabic)</option>
+                    <option value="Chinese">中文 (Chinese)</option>
+                    <option value="Japanese">日本語 (Japanese)</option>
+                    <option value="Korean">한국어 (Korean)</option>
+                    <option value="Russian">Русский (Russian)</option>
+                    <option value="Italian">Italiano (Italian)</option>
+                    <option value="Dutch">Nederlands (Dutch)</option>
+                </optgroup>
+
+                <optgroup label="More Indian Languages">
+                    <option value="Telugu">తెలుగు (Telugu)</option>
+                    <option value="Malayalam">മലയാളം (Malayalam)</option>
+                    <option value="Kannada">ಕನ್ನಡ (Kannada)</option>
+                    <option value="Bengali">বাংলা (Bengali)</option>
+                    <option value="Marathi">मराठी (Marathi)</option>
+                    <option value="Gujarati">ગુજરાતી (Gujarati)</option>
+                    <option value="Punjabi">ਪੰਜਾਬੀ (Punjabi)</option>
+                    <option value="Urdu">اردو (Urdu)</option>
+                    <option value="Odia">ଓଡ଼ିଆ (Odia)</option>
+                </optgroup>
+
+                <optgroup label="More International Languages">
+                    <option value="Turkish">Türkçe (Turkish)</option>
+                    <option value="Thai">ไทย (Thai)</option>
+                    <option value="Vietnamese">Tiếng Việt (Vietnamese)</option>
+                    <option value="Indonesian">Bahasa Indonesia</option>
+                    <option value="Swahili">Kiswahili (Swahili)</option>
+                    <option value="Greek">Ελληνικά (Greek)</option>
+                    <option value="Hebrew">עברית (Hebrew)</option>
+                    <option value="Polish">Polski (Polish)</option>
+                    <option value="Ukrainian">Українська (Ukrainian)</option>
+                </optgroup>
+
+            </select>
+
+        </section>
+
+        <button type="submit">
+            Analyze Document
+        </button>
+
+    </form>
+
+    <footer>
+        Your documents deserve to be understood clearly.
+        <br>
+        NammaDoc AI | Edvinci AI Hackathon 2026
+        <br>
+        Demo only. Do not upload real personal documents.
+    </footer>
+
+</main>
+
+</body>
+</html>
