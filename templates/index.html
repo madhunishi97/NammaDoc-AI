@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,125 +8,300 @@
 
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
+
 body{
     font-family:Inter,Segoe UI,Arial,sans-serif;
-    background:#090d1b;color:#f5f6ff;
+    background:#090d1b;
+    color:#f5f6ff;
     min-height:100vh;
 }
+
 .wrapper{display:flex;min-height:100vh}
+
 .sidebar{
-    width:245px;background:#101629;
+    width:245px;
+    background:#101629;
     border-right:1px solid #252d45;
-    padding:30px 20px;flex-shrink:0;
+    padding:30px 20px;
+    flex-shrink:0;
 }
+
 .logo{font-size:25px;font-weight:800;color:#a78bfa}
 .logo span{color:#38bdf8}
 .tagline{font-size:12px;color:#8994ad;margin-top:7px}
 .nav{margin-top:55px}
+
 .nav-item{
-    padding:14px 16px;border-radius:12px;
-    color:#a9b2c9;margin-bottom:9px;
+    padding:14px 16px;
+    border-radius:12px;
+    color:#a9b2c9;
+    margin-bottom:9px;
     font-size:14px;
 }
+
 .nav-item.active{
     background:linear-gradient(100deg,#663de0,#2868c9);
     color:white;
 }
+
 .sidebar-bottom{
-    margin-top:90px;padding:16px;
-    background:#19223a;border-radius:14px;
-    font-size:12px;color:#aeb8d0;line-height:1.7;
+    margin-top:90px;
+    padding:16px;
+    background:#19223a;
+    border-radius:14px;
+    font-size:12px;
+    color:#aeb8d0;
+    line-height:1.7;
 }
-.main{flex:1;padding:35px 5%;max-width:1400px;margin:auto;width:100%}
+
+.main{
+    flex:1;
+    padding:35px 5%;
+    max-width:1400px;
+    margin:auto;
+    width:100%;
+}
+
 .topbar{
-    display:flex;justify-content:space-between;
-    align-items:center;gap:15px;flex-wrap:wrap;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+    flex-wrap:wrap;
 }
+
 .status{
-    background:#14372e;color:#6ee7b7;
+    background:#14372e;
+    color:#6ee7b7;
     border:1px solid #23614b;
-    padding:8px 13px;border-radius:30px;font-size:12px;
+    padding:8px 13px;
+    border-radius:30px;
+    font-size:12px;
 }
+
 .hero{margin-top:65px;margin-bottom:35px}
+
 .hero .eyebrow{
-    color:#a78bfa;font-size:12px;
-    letter-spacing:2px;font-weight:bold;
+    color:#a78bfa;
+    font-size:12px;
+    letter-spacing:2px;
+    font-weight:bold;
 }
-h1{font-size:clamp(32px,5vw,52px);margin:16px 0;line-height:1.15}
+
+h1{
+    font-size:clamp(32px,5vw,52px);
+    margin:16px 0;
+    line-height:1.15;
+}
+
 h1 span{
     background:linear-gradient(90deg,#a78bfa,#38bdf8);
-    -webkit-background-clip:text;color:transparent;
+    -webkit-background-clip:text;
+    color:transparent;
 }
-.hero p{color:#9ca8c2;line-height:1.8;max-width:650px;font-size:15px}
+
+.hero p{
+    color:#9ca8c2;
+    line-height:1.8;
+    max-width:650px;
+    font-size:15px;
+}
+
 .stats{
-    display:grid;grid-template-columns:repeat(3,1fr);
-    gap:16px;margin:35px 0;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:16px;
+    margin:35px 0;
 }
+
 .stat{
-    background:#121a30;border:1px solid #27314c;
-    padding:20px;border-radius:16px;
+    background:#121a30;
+    border:1px solid #27314c;
+    padding:20px;
+    border-radius:16px;
 }
-.stat strong{display:block;font-size:22px;margin-bottom:7px}
+
+.stat strong{
+    display:block;
+    font-size:22px;
+    margin-bottom:7px;
+}
+
 .stat small{color:#929db6}
+
 .panel{
     background:linear-gradient(145deg,#151e36,#10172a);
-    border:1px solid #303b5b;border-radius:22px;
-    padding:30px;margin-top:25px;
+    border:1px solid #303b5b;
+    border-radius:22px;
+    padding:30px;
+    margin-top:25px;
     box-shadow:0 20px 60px #0003;
 }
+
 .panel h2{font-size:21px;margin-bottom:9px}
-.muted{color:#929db6;font-size:13px;line-height:1.7}
+
+.muted{
+    color:#929db6;
+    font-size:13px;
+    line-height:1.7;
+}
+
+/* IMPROVED UPLOAD AREA */
+
 .upload{
-    margin-top:24px;border:2px dashed #59658a;
-    border-radius:17px;padding:38px 20px;
-    text-align:center;background:#0d1529;
-    cursor:pointer;transition:.2s;
+    margin-top:25px;
+    border:2px dashed #596b9b;
+    border-radius:20px;
+    padding:42px 20px;
+    text-align:center;
+    background:linear-gradient(145deg,#111c35,#0d1529);
+    cursor:pointer;
+    display:block;
+    transition:all .25s ease;
 }
-.upload:hover{border-color:#a78bfa;background:#151d37}
-.upload-icon{font-size:42px;margin-bottom:14px}
-.upload h3{font-size:17px;margin-bottom:8px}
+
+.upload:hover,
+.upload.dragover{
+    border-color:#a78bfa;
+    background:#182344;
+    transform:translateY(-2px);
+    box-shadow:0 10px 35px #7448ed20;
+}
+
+.upload-icon{
+    width:76px;
+    height:76px;
+    margin:0 auto 18px;
+    display:grid;
+    place-items:center;
+    border-radius:22px;
+    background:linear-gradient(145deg,#49368d,#214c83);
+    font-size:36px;
+}
+
+.upload h3{
+    font-size:19px;
+    margin-bottom:9px;
+}
+
 .upload input{display:none}
-.file-name{color:#7dd3fc;font-size:13px;margin-top:12px}
-.fields{
-    display:grid;grid-template-columns:1fr 1fr;
-    gap:18px;margin-top:25px;
-}
-.field label{display:block;color:#c5cce0;font-size:13px;margin-bottom:10px}
-select{
-    width:100%;padding:14px;background:#0b1326;
-    color:white;border:1px solid #394564;
-    border-radius:11px;outline:none;
-}
-.submit{
-    width:100%;margin-top:25px;padding:16px;
-    border:0;border-radius:12px;
+
+.browse-btn{
+    display:inline-block;
+    margin:17px 0 14px;
+    padding:12px 27px;
+    border-radius:10px;
     background:linear-gradient(100deg,#7448ed,#2879d6);
-    color:white;font-size:15px;font-weight:bold;
-    cursor:pointer;transition:.2s;
+    color:white;
+    font-size:13px;
+    font-weight:700;
+    box-shadow:0 5px 20px #7448ed35;
 }
-.submit:hover{filter:brightness(1.15);transform:translateY(-1px)}
+
+.file-name{
+    color:#7dd3fc;
+    font-size:13px;
+    margin-top:12px;
+    overflow-wrap:anywhere;
+}
+
+.fields{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+    margin-top:25px;
+}
+
+.field label{
+    display:block;
+    color:#c5cce0;
+    font-size:13px;
+    margin-bottom:10px;
+}
+
+select{
+    width:100%;
+    padding:14px;
+    background:#0b1326;
+    color:white;
+    border:1px solid #394564;
+    border-radius:11px;
+    outline:none;
+}
+
+select:focus{border-color:#a78bfa}
+
+.analysis-info{
+    padding:14px;
+    background:#0b1326;
+    border:1px solid #394564;
+    border-radius:11px;
+    color:#a5b4fc;
+    font-size:13px;
+}
+
+.submit{
+    width:100%;
+    margin-top:25px;
+    padding:16px;
+    border:0;
+    border-radius:12px;
+    background:linear-gradient(100deg,#7448ed,#2879d6);
+    color:white;
+    font-size:15px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.submit:hover{
+    filter:brightness(1.15);
+    transform:translateY(-1px);
+}
+
 .submit:disabled{opacity:.6;cursor:wait}
+
 .features{
-    display:grid;grid-template-columns:repeat(3,1fr);
-    gap:16px;margin-top:25px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:16px;
+    margin-top:25px;
 }
+
 .feature{
-    background:#121a30;border:1px solid #27314c;
-    padding:20px;border-radius:15px;
+    background:#121a30;
+    border:1px solid #27314c;
+    padding:20px;
+    border-radius:15px;
 }
+
 .feature .ico{font-size:25px;margin-bottom:12px}
 .feature h3{font-size:14px;margin-bottom:8px}
-.feature p{font-size:12px;color:#929db6;line-height:1.7}
-footer{text-align:center;color:#77829b;font-size:12px;padding:35px 10px}
+
+.feature p{
+    font-size:12px;
+    color:#929db6;
+    line-height:1.7;
+}
+
+footer{
+    text-align:center;
+    color:#77829b;
+    font-size:12px;
+    padding:35px 10px;
+}
+
 @media(max-width:850px){
     .sidebar{display:none}
     .main{padding:25px 18px}
     .hero{margin-top:45px}
 }
+
 @media(max-width:550px){
     .stats,.features{grid-template-columns:1fr}
     .fields{grid-template-columns:1fr}
     .panel{padding:20px}
+    .upload{padding:30px 14px}
 }
 </style>
 </head>
@@ -188,22 +364,41 @@ footer{text-align:center;color:#77829b;font-size:12px;padding:35px 10px}
         <h2>✦ Analyze Your Document</h2>
         <p class="muted">Upload a document to get your AI-powered explanation.</p>
 
-        <form action="/upload" method="POST" enctype="multipart/form-data" id="uploadForm">
+        <form action="/upload" method="POST"
+              enctype="multipart/form-data" id="uploadForm">
 
-            <label class="upload" for="document">
+            <label class="upload" for="document" id="dropZone">
+
                 <div class="upload-icon">☁️</div>
-                <h3>Drop your document here</h3>
-                <p class="muted">Or click to browse files</p>
-                <p class="muted">PDF (minimum 2 pages), JPG, PNG, WEBP · Max 10 MB</p>
-                <div class="file-name" id="fileName">No file selected</div>
-                <input type="file" id="document" name="file"
-                    accept=".pdf,.jpg,.jpeg,.png,.webp,application/pdf,image/jpeg,image/png,image/webp"
-                    required>
+
+                <h3>Upload your document</h3>
+
+                <p class="muted">Drag and drop your file here</p>
+
+                <span class="browse-btn">Browse Files</span>
+
+                <p class="muted">
+                    PDF (minimum 2 pages), JPG, PNG, WEBP
+                </p>
+
+                <p class="muted">Maximum file size: 10 MB</p>
+
+                <div class="file-name" id="fileName">
+                    No file selected
+                </div>
+
+                <input type="file"
+                       id="document"
+                       name="file"
+                       accept=".pdf,.jpg,.jpeg,.png,.webp,application/pdf,image/jpeg,image/png,image/webp"
+                       required>
             </label>
 
             <div class="fields">
+
                 <div class="field">
                     <label for="language">Choose Explanation Language</label>
+
                     <select id="language" name="language" required>
                         <option value="English">English</option>
                         <option value="Tamil">Tamil</option>
@@ -239,41 +434,48 @@ footer{text-align:center;color:#77829b;font-size:12px;padding:35px 10px}
                         <option value="Ukrainian">Ukrainian</option>
                     </select>
                 </div>
+
                 <div class="field">
                     <label>AI Analysis</label>
-                    <div style="padding:14px;background:#0b1326;border:1px solid #394564;border-radius:11px;color:#a5b4fc;font-size:13px">
+                    <div class="analysis-info">
                         ✦ Summary · Key Facts · Checklist · Q&A
                     </div>
                 </div>
+
             </div>
 
             <button class="submit" type="submit" id="submitBtn">
                 ✦ Analyze My Document
             </button>
+
         </form>
     </section>
 
     <section class="features">
+
         <div class="feature">
             <div class="ico">📄</div>
             <h3>Simple Summary</h3>
             <p>Understand complex documents in clear language.</p>
         </div>
+
         <div class="feature">
             <div class="ico">📅</div>
             <h3>Important Details</h3>
             <p>Identify dates, amounts, responsibilities and conditions.</p>
         </div>
+
         <div class="feature">
             <div class="ico">🤖</div>
             <h3>Ask Your Document</h3>
             <p>Ask questions and receive document-grounded answers.</p>
         </div>
+
     </section>
 
     <footer>
         NammaDoc AI · Built for accessible document understanding.<br><br>
-        Informational tool only. Not legal, financial or medical advice.
+        Informational tool only. Not legal, financial or medical advice.<br>
         Demo only — do not upload real personal documents.
     </footer>
 
@@ -285,23 +487,76 @@ const fileInput = document.getElementById("document");
 const fileName = document.getElementById("fileName");
 const form = document.getElementById("uploadForm");
 const submitBtn = document.getElementById("submitBtn");
+const dropZone = document.getElementById("dropZone");
 
-fileInput.addEventListener("change", function(){
-    if(this.files.length){
-        const file = this.files[0];
-        fileName.textContent = "✓ " + file.name;
+const maxSize = 10 * 1024 * 1024;
 
-        if(file.size > 10 * 1024 * 1024){
-            alert("File size must be 10 MB or less.");
-            this.value = "";
-            fileName.textContent = "No file selected";
-        }
-    } else {
+const allowedExtensions = [
+    "pdf", "jpg", "jpeg", "png", "webp"
+];
+
+function showFile(file) {
+    if (!file) return false;
+
+    const extension = file.name.split(".").pop().toLowerCase();
+
+    if (!allowedExtensions.includes(extension)) {
+        alert("Please select a PDF or supported image file.");
+        fileInput.value = "";
         fileName.textContent = "No file selected";
+        return false;
+    }
+
+    if (file.size > maxSize) {
+        alert("File size must be 10 MB or less.");
+        fileInput.value = "";
+        fileName.textContent = "No file selected";
+        return false;
+    }
+
+    fileName.textContent = "✓ Selected: " + file.name;
+    return true;
+}
+
+fileInput.addEventListener("change", function() {
+    showFile(this.files[0]);
+});
+
+["dragenter", "dragover"].forEach(eventName => {
+    dropZone.addEventListener(eventName, function(event) {
+        event.preventDefault();
+        event.stopPropagation();
+        dropZone.classList.add("dragover");
+    });
+});
+
+["dragleave", "drop"].forEach(eventName => {
+    dropZone.addEventListener(eventName, function(event) {
+        event.preventDefault();
+        event.stopPropagation();
+        dropZone.classList.remove("dragover");
+    });
+});
+
+dropZone.addEventListener("drop", function(event) {
+    const files = event.dataTransfer.files;
+
+    if (!files.length) return;
+
+    try {
+        fileInput.files = files;
+        showFile(files[0]);
+    } catch (error) {
+        alert("Please use Browse Files to select your document.");
     }
 });
 
-form.addEventListener("submit", function(){
+form.addEventListener("submit", function(event) {
+    if (!fileInput.files.length || !showFile(fileInput.files[0])) {
+        event.preventDefault();
+        return;
+    }
+
     submitBtn.disabled = true;
     submitBtn.textContent = "⏳ Analyzing document...";
 });
@@ -309,3 +564,4 @@ form.addEventListener("submit", function(){
 
 </body>
 </html>
+```
